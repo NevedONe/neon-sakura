@@ -39,7 +39,7 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
     <main className="flex min-h-screen items-center justify-center px-4">
       <div className="w-full max-w-sm rounded-2xl border border-white/10 bg-white/5 p-8 shadow-xl">
         <h1 className="mb-1 text-center text-2xl font-bold">
-          <span className="text-pink-400">🌸</span> Neon Sakura
+          <span className="text-sky-400">🌊</span> Wavo
         </h1>
         <p className="mb-6 text-center text-sm text-zinc-400">
           {isRegister ? "Neues Konto erstellen" : "Willkommen zurück"}

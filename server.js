@@ -78,6 +78,6 @@ app.prepare().then(() => {
   });
 
   httpServer.listen(port, () => {
-    console.log(`> Neon Sakura läuft auf http://localhost:${port}`);
+    console.log(`> Wavo läuft auf http://localhost:${port}`);
   });
 });

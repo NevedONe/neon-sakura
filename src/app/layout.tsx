@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Neon Sakura",
+  title: "Wavo",
   description: "Chat-App im Discord-Stil",
 };
 
